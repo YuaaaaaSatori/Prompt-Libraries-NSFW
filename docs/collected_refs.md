@@ -2,7 +2,7 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 338 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 342 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(20 条)
@@ -43,7 +43,7 @@
 
 - **#857 成人向概念私房 conceptual boudoir：整组照片围绕一个你选的想法/故事，服装、道具、场景、光、后期都为它服务；和经典私房（以舒适与讨好光为中心）、美妆摄影（脸与妆）区分；主题可从一个多年的梦、新篇章、里程碑或某个年代/地点出发** — [Boudoir Guru](https://boudoir.guru/what-is-conceptual-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 
-## 2 景别构图(63 条)
+## 2 景别构图(65 条)
 
 
 ### 2.1 景别与取景(8)
@@ -57,7 +57,7 @@
 - **#1202 成人向艺术人体的取景：公式“成年主体+视角/姿势+取景范围+光+场景+摄影处理”，取景写成可决定的具体范围（from the shoulders to the hips）、用近距裁切把身体变成曲线“风景”、主体只占三分之一配大片暗部留白；相机参数不能替代说清“相机看到什么”** — [Figureloom Guides（figureloom.com）](https://figureloom.com/guides/fine-art-nude-ai-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、2.4
 - **#1295 成人向图像的取景与画幅对齐：景别词要和画幅配对（全身/站姿→9:16，肖像/中景→3:4，带环境→4:3，横躺或双人宽景→16:9，头肩→1:1），一张图只写一个姿势，主体首句写明成年年龄段，镜头 85/50/35mm 对应肖像/中景/全身** — [Nextpart AI Blog（nextpart.ai）](https://nextpart.ai/blog/nsfw-ai-image-prompts-2026-10-27) · 实测 · 许可标注:未标注 · 次要子分类:2.3、6.1
 
-### 2.2 机位与视角(28)
+### 2.2 机位与视角(30)
 
 - **#34 第一人称 POV 控制（Illustrious LoRA 经验）** — [Civitai (Female POV LoRA)](https://civitai.com/models/1460002/female-pov-1st-person-point-of-view) · 教程/文章 · 许可标注:未标注 · 次要子分类:17.4
 - **#141 成人向机位清单：机位高度/景别/镜头词** — [Fellowi Blog（NSFW 姿势与机位）](https://fellowi.com/blog/nsfw-ai-poses-and-camera-angles) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.1、2.3
@@ -87,6 +87,8 @@
 - **#1415 成人向私房：机位决定身形多于身材——相机太低会扭曲比例、太高会把身体缩短、正面平拍会把形体压平；略高于眼平柔化脸并突出眼睛，从侧面斜拍强调曲线、收窄腰线，从床尾拍可显著拉长腿；配合“微转髋、屈一膝、轻拱背、下巴前伸、手臂离开躯干一点”和有方向的光来雕塑** — [Dana Marshall Boudoir](https://www.danamarshallboudoir.com/blog/boudoir-is-not-about-the-body-its-about-positioning-easton-ma-photographer) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4、6.7
 - **#1423 成人向私房的镜子构图五式：落地镜“一张图两个视角”（本人侧脸、镜中正面）、看着镜中的自己（从肩后或侧面拍、不看镜头）、只拍镜中像（镜框成“画中画”）、小镜子只收一处特写（眼、补口红的唇、肩）、浴室大镜配蒸汽烛光晨光；机位与镜子成角度让相机不入镜，焦点只能二选一（人或镜像）** — [Leif Sundelius](https://leifsundelius.com/boudoir/two-perspectives-on-you-what-mirrors-can-achieve-in-a/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.5
 - **#1487 成人向私房（boudoir）三个“热销”机位：背后视角要绕到身后而不是侧面；仰躺全身从头顶一侧沿身体往下拍、下巴抬向镜头；脸＋胸口半身用露肩毛衣或床单遮挡做“暗示裸露”；姿势不顺就先换机位高度** — [ShootProof (OWN Boudoir)](https://www.shootproof.com/blog/boudoir-photo-poses/) · 教程/文章 · 许可标注:未标注
+- **#1583 成人向私房（boudoir）人像的四种机位：平视最常用、自然亲近；高角度让脸成为焦点、身体向画面深处“递进”，适合表现放松梦幻的神情；正俯视（bird's-eye）配合躺姿，可直视镜头或看向别处；低角度少用，用来表现自信与主导感** — [Black Lace Boudoir（blacklaceboudoir.com）](https://blacklaceboudoir.com/best-camera-angles-to-use-in-boudoir-photography/) · 教程/文章 · 许可标注:未标注
+- **#1591 成人向私房（boudoir）五种基础姿势与对应机位：靠床沿坐地从侧面或上方拍、仰躺床上从头顶方向高机位拍并抬下巴、背身扭腰回头的过肩姿势、跪姿从侧面或上方拍、俯卧撑肘抬一侧大腿从正面低机位拍；每种都靠换腿位和手位做体型变体** — [Toastography Premium Boudoir（toastography.ca）](https://www.toastography.ca/blog/posing-guide-5-best-boudoir-photo-shoot-poses) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.3
 
 ### 2.3 镜头焦段与景深(11)
 
@@ -226,10 +228,10 @@
 - **#97 bare back / backless outfit 背部露出** — [Danbooru Wiki (社区维基，无明确开源许可，仅摘要+短标签)](https://danbooru.donmai.us/wiki_pages/bare_back) · 社区维基 · 许可标注:无明确许可(仅摘要/链接)
 - **#268 横乳/下乳/侧谷间对照：露出程度与服装副作用** — [Kawaii Prompt Lab（Sideboob & Underboob Prompt Test）](https://kawaiipromptlab.com/en/tips/sideboob-underboob-test/) · 实测 · 许可标注:未标注
 
-## 5 光影氛围(63 条)
+## 5 光影氛围(65 条)
 
 
-### 5.1 光源与方向(28)
+### 5.1 光源与方向(29)
 
 - **#40 丝绸闺房窗光（CarePhoto 提示词）** — [CarePhoto AI](https://www.carephoto.art/prompt-bank/boudoir-silk-window-light) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.1
 - **#202 光线方向短语与四种胶片调色** — [PicassoIA Blog（5 Camera Angle Prompts for Adult AI Photos）（Lighting Direction & Film Stock）](https://blog.picassoia.com/5-camera-angle-prompts-for-adult-ai-photos) · 教程/文章 · 许可标注:未标注 · 次要子分类:8.3
@@ -259,6 +261,11 @@
 - **#1391 成人向情侣私房的双人布光与动作：柔窗光里让一人略靠近光源，避免两张脸一样平（要统一不要雷同）；伦勃朗式单侧光下两人半转向彼此、一张脸亮一张脸落入柔影，做出主次；剪影要背景比人亮、两人之间留小缝隙（颈线、腰间的手、亲吻前额头间的一点空）；动作写“路径”而不是位置（近到唇不碰、停住呼吸）** — [PhotoMaxi（photomaxi.com）](https://photomaxi.com/blog/nude-couple-photography) · 教程/文章 · 许可标注:未标注
 - **#1463 成人私房的“通透逆光”和“剪影”可以用同一套窗光布置切换：人物背对挂白纱帘的窗、纱帘把光变柔变匀；加一块白色反光板把光反打回人物＝明亮梦幻、眼里有眼神光；撤掉反光板并按窗户亮度曝光（快门提高约 10 倍）＝人物变成深色剪影** — [Boudoir By Shelby（shelbyleigh.com）](https://shelbyleigh.com/boudoir/photographers-how-to-backlit-dreamy-set-up-plus-silhouettes/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.5
 - **#1519 成人向私房（boudoir）布光：先从大而近的柔光开始再谈戏剧光；方向比亮度重要——侧光和 short lighting（照亮远离镜头那半边脸）塑形显瘦，broad lighting 会让脸显宽，正面光会压平身体；阴影要“受控”保留细节，关掉顶灯、不混色温；浪漫/暗调感性/魅惑/黑白四种情绪各配一套光** — [Your Hollywood Portrait](https://yourhollywoodportrait.weebly.com/home/boudoir-photography-lighting-a-comprehensive-guide) · 教程/文章 · 许可标注:未标注
+- **#1599 成人向私房（boudoir）人像的“光随姿势走”：主光放在被摄者前后各约 45° 的安全区内——后 45° 掠过轮廓出低调雕塑感、约 90° 侧光出分割光、前 45° 明亮柔和偏婚纱私房；光再往正面走就进入“扁平区”，阴影被填满、身形显宽；窗光不能动时就把身体转约 45° 对着窗** — [Believe in Boudoir（believeinboudoir.com）](https://believeinboudoir.com/blog/light-and-pose-work-together) · 教程/文章 · 许可标注:未标注
+
+### 5.2 时段与天空光(1)
+
+- **#1575 成人向外景私房按“时段选光”：黄金时刻柔暖适合浪漫空灵、蓝调时刻冷而有情绪、正午硬光要躲进阴影或加柔光布、阴天天然柔光无硬影、夜间用人工光加长曝光做戏剧感；再按地形配氛围（山景显力量、湖边加水的流动感、林间斑驳光、沙漠暖色、老镇做旧质感、瀑布给竖构图）** — [Sabrina Harrison Photography](https://www.sabrinaharrisonphotography.com/beyond-the-studio) · 教程/文章 · 许可标注:未标注
 
 ### 5.3 室内光源与色温(7)
 
