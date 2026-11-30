@@ -2,13 +2,13 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 342 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 346 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
-## 1 场景主题(20 条)
+## 1 场景主题(21 条)
 
 
-### 1.1 室内与居所场景(12)
+### 1.1 室内与居所场景(13)
 
 - **#33 卧室肖像模板（非露骨基础款）** — [LustFind](https://lustfind.com/how-to/novelai-nsfw-image-guide) · 教程/文章 · 许可标注:未标注
 - **#38 把卧室当片场设计** — [VideoAny Blog](https://videoany.io/blog/posts/nsfw-ai-bedroom-scene-generator) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5
@@ -22,6 +22,7 @@
 - **#1188 成人向 boudoir 组图的场景法：整组只用一个房间、不同机位讲故事；按“全景交代房间→半身穿搭→手/蕾丝/窗光脸部特写”10–15 张；单侧柔光+面料名** — [KinkAI Blog（kinkai.me）](https://kinkai.me/blog/boudoir-ai-photos-without-a-photographer) · 教程/文章 · 许可标注:未标注 · 次要子分类:4.2
 - **#1238 成人向卧室场景要“有人住过”：按床型定调（king-size 皱白床单、低矮日式床、四柱床帐幔、丝绒贵妃椅）、用暖色台灯或纱帘晨光、床头放半杯水/充电手机/扣着的书、椅背搭衣服；人物要写“压陷床垫”避免悬浮，机位略高 10–15 度** — [HackAIGC Blog（hackaigc.com）](https://www.hackaigc.com/blog/bedroom-scene-prompt-ai) · 实测 · 许可标注:未标注
 - **#1503 成人向私房不只在卧室拍：七类地点各有“质感关键词”——精品酒店套房（丝绒家具、落地窗、浴缸）、自家非常规角落（洒满阳光的厨房台面、阅读角、走廊楼梯、带戏剧阴影的白墙）、有个性的影棚、工业风 loft（裸砖、水泥地、大窗与柔软内衣/飘逸布料的反差）、民宿木屋、华丽浴室（爪脚浴缸、雾面镜、蒸汽淋浴间）、包场咖啡馆/酒吧** — [Studio Phantasmagoria](https://phantasmagoria.ca/en/stunning-locations-for-boudoir-photoshoot-montreal/) · 教程/文章 · 许可标注:未标注
+- **#1607 成人向居家私房（boudoir）场景布置：通常以床为主场，也可用卧室角落或客厅一隅；先清掉床头柜上的水瓶、充电线等杂物让背景干净，选大窗或玻璃门附近，用白色纱帘柔化直射阳光，再加一两件家里现成的道具（复古镜子、一束花、毛绒盖毯）增加层次；手机人像模式虚化背景、高低机位都试** — [MC Boudoir（mcboudoir.com）](https://www.mcboudoir.com/post/diy-boudoir-photoshoot-tips-for-capturing-stunning-images-at-home) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5
 
 ### 1.2 户外城市与自然场景(1)
 
@@ -43,7 +44,7 @@
 
 - **#857 成人向概念私房 conceptual boudoir：整组照片围绕一个你选的想法/故事，服装、道具、场景、光、后期都为它服务；和经典私房（以舒适与讨好光为中心）、美妆摄影（脸与妆）区分；主题可从一个多年的梦、新篇章、里程碑或某个年代/地点出发** — [Boudoir Guru](https://boudoir.guru/what-is-conceptual-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 
-## 2 景别构图(65 条)
+## 2 景别构图(66 条)
 
 
 ### 2.1 景别与取景(8)
@@ -90,7 +91,7 @@
 - **#1583 成人向私房（boudoir）人像的四种机位：平视最常用、自然亲近；高角度让脸成为焦点、身体向画面深处“递进”，适合表现放松梦幻的神情；正俯视（bird's-eye）配合躺姿，可直视镜头或看向别处；低角度少用，用来表现自信与主导感** — [Black Lace Boudoir（blacklaceboudoir.com）](https://blacklaceboudoir.com/best-camera-angles-to-use-in-boudoir-photography/) · 教程/文章 · 许可标注:未标注
 - **#1591 成人向私房（boudoir）五种基础姿势与对应机位：靠床沿坐地从侧面或上方拍、仰躺床上从头顶方向高机位拍并抬下巴、背身扭腰回头的过肩姿势、跪姿从侧面或上方拍、俯卧撑肘抬一侧大腿从正面低机位拍；每种都靠换腿位和手位做体型变体** — [Toastography Premium Boudoir（toastography.ca）](https://www.toastography.ca/blog/posing-guide-5-best-boudoir-photo-shoot-poses) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.3
 
-### 2.3 镜头焦段与景深(11)
+### 2.3 镜头焦段与景深(12)
 
 - **#172 成人向照片感：光源、镜头距离、角度、焦点四件事** — [Nureta Developer Guides（Lighting, Camera, and Composition）](https://developer.nureta.ai/blog/nsfw-image-lighting-composition-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1
 - **#418 成人向角色图的景深：说清哪个部位清晰、主体先写、用光而不只用虚化做分离** — [Fellowi Blog Focus and Backgrounds in Adult AI Character Art](https://fellowi.com/blog/nsfw-ai-depth-of-field-and-backgrounds) · 实测 · 许可标注:未标注
@@ -103,6 +104,7 @@
 - **#1471 成人向魅惑/私房全身照的机位三条：腿离镜头比躯干近就会透视变形（低机位＋倾斜时腿显得巨大），要让腿和躯干保持在离镜头等距的同一平面，或退远换长焦；机位略低于视线、让人微微低头抬眼，得到“挑逗”而非“傲慢”的眼神；僵硬时先放松双肩，让手有事做（捻一缕头发、轻触肩带）并用眼角看镜头** — [New York Institute of Photography（courses.nyip.edu）](https://courses.nyip.edu/course_assets/lms-ck/f/files/NYI_Glamor.pdf) · 实测 · 许可标注:未标注 · 次要子分类:2.2、2.6
 - **#1543 成人向私房构图看“视线流”：身体本身就是引导线，要么全身入画让肩到脚尖的线有终点，要么别在关节处突兀裁断；斜 45° 横躺在床上给出一条对角线，靠墙/靠家具的手臂形成直线；大光圈要顾及四肢别糊成没来由的一截，最亮处不能是背景杂物** — [Photography Project](https://photographyproject.uk/tips-technique/boudoir-photo-ideas-poses-tips/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4
 - **#1559 成人向情侣私房的“轮流当主角”构图：不必每张都把两人拍清楚——一人合焦、另一人虚化或只露肩背和手；换视角（从上往下拍躺着的两人、换焦段）决定背景和强调部位；近景拍脸部情绪，或做不露脸的手、肩、腰局部** — [Shotkit](https://shotkit.com/couples-boudoir/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
+- **#1631 成人向私房/魅惑（glamour & boudoir）人像的焦段与机位：室内空间窄时 50mm 也能用，全画幅首选 85mm、有空间用 135mm；室外用 28–135mm 变焦方便取高低机位，长焦端拍全身让人物从背景里“跳出来”；光以柔和窗光为主** — [JoeFarace.com（joefarace.com）](https://joefarace.com/building-a-basic-lens-kit-for-glamour-boudoir-phootgraphy/) · 教程/文章 · 许可标注:未标注
 
 ### 2.4 构图法则与画幅(11)
 
@@ -314,10 +316,10 @@
 - **#1431 成人向淋浴私房的“湿”要服务于暗示而不是暴露：肩头接水流、手贴瓷砖、隔着蒸汽的侧脸、背部曲线、湿布料贴身；造型决定基调——湿白棉衬衫偏古典浪漫、水下黑色内衣更大胆编辑感、薄纱睡袍有层次，裸身则靠线条、阴影和剪影；光比水更重要** — [TNM Creative](https://tnmcreative.ca/2026/06/27/shower-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 - **#1551 成人向艺术人体的“质感对比”：皮肤的柔与布料（丝绸雪纺顺曲线、亚麻粗纱半遮半露、白衬衫给结构）或粗糙表面（粗石、旧木、风化金属）的硬形成对话；硬光放大质感与瑕疵、软光把皮肤布料与表面融成一体，窗光掠过皮肤显出毛孔** — [Guy Carnegie（guycarnegie.com）](https://www.guycarnegie.com/exploring-texture-in-nude-photography-a-study-in-contrasts/) · 实测 · 许可标注:未标注 · 次要子分类:1.3、5.1
 
-## 6 姿势动作(45 条)
+## 6 姿势动作(47 条)
 
 
-### 6.1 站立与全身姿态(18)
+### 6.1 站立与全身姿态(19)
 
 - **#203 成人向复古 Pinup：魅力光 + 俏皮姿势 + 年代造型** — [AI Image Generator NSFW（How to Make Pinup NSFW AI Art 2026）](https://aiimagegeneratornsfw.com/how-to-make-pinup-nsfw-ai-art-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.6、8.3
 - **#339 闺房姿势五原则与五个经典姿势** — [Believe in Boudoir The Art of Posing in Sensual Boudoir](https://blog.believeinboudoir.com/intro-to-posing-for-boudoir/) · 教程/文章 · 许可标注:未标注
@@ -337,6 +339,7 @@
 - **#1147 成人向姿势标签词典（booru 下划线写法）：低位（crouching 脚跟离地/squatting 脚跟着地/low_squat）、跪姿三种、躯干（leaning_forward 朝镜头/bent_over/arched_back）、躺姿、腿部开合与 hips_thrust_forward；provocative_pose 这类泛词只当气氛** — [BetterWaifu](https://betterwaifu.com/blog/ai-pose-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.2、6.3
 - **#1311 成人向私房姿势按六问顺序搭：整体概念（坐/卧/站，要突出哪个部位）→腿（不过弯不全直＋绷脚尖）→手（给一个任务：拨头发、沿腿滑过、拉肩带）→拱背→头（下巴前伸/仰起、肩下沉拉长脖子）→表情（具体指令：眼看下、唇微启），别写“be sexy”** — [Behind the Shutter（Shutter Magazine）](https://www.behindtheshutter.com/posing-tips-for-powerful-boudoir-images/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.2、6.7
 - **#1447 成人向复杂姿势别只靠文字：用无脸灰色人偶的姿势参考图（AI Pose Gallery 约 1,400 张、多角度，含单人/上半身/双人与性感姿势）做图生图或多图参考——图1放人物设定（三面图优于单张）、图2放姿势，提示写“姿势、身体朝向、四肢位置、手的放法、头部角度、机位与构图严格匹配 @image2”；姿势跑偏就加强“精确一致、不要改动”或降低重绘幅度，本地可提 OpenPose 骨架走 ControlNet** — [GenBunny ブログ（genbunny.com）](https://genbunny.com/ja/blog/nsfw-pose-references-ai-images-tutorial) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
+- **#1623 私房（boudoir）十个基础姿势的机位写法：趴姿托腮从略高处拍拉长背线，侧卧撑肘叠胯、上侧膝前屈从正前拍，床沿坐回眸从背后斜拍，门框倚肩配侧窗光并让近机位一侧胯部外送成 S 形；整体“从略高处拍、不从下往上”，手要有事做** — [12img（12img.com）](https://www.12img.com/blog/boudoir-photography-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1
 
 ### 6.2 坐姿(5)
 
@@ -346,7 +349,7 @@
 - **#758 成人向“晨光、他的衬衫”私房跪姿：阴天侧窗光、关掉其余灯；跪在床上先直立再往脚跟坐回两厘米，躯干转向光约四分之三、近镜头一侧的胯微前送、腰轻拱、肩后沉；一手抬过腰（拢发、拉衬衫领口），一手落在大腿上，脸转开或被头发遮住** — [Boudoir Central](https://boudoircentral.com/looks/tpl-0001) · 教程/文章 · 许可标注:未标注
 - **#810 成人向“只用床单”私房（sheets only）：床单先遮后放——开场用跪坐、床单搭过胸前并用手托在胸下、低头看肩、拱背微抬下巴的“害羞”式，熟了再仰躺拱背、一手在发间一手抱身、床单穿过腿间、眼神对镜的“俏皮”式；坐床角膝盖分开、踮脚、床单从腿间拉到胸前做 implied nude，机位斜 45°；白床单反光柔、红色丝缎床单更戏剧** — [Angelica Pompy / Andreea B Ballen / LeeAnn Fulton Boudoir](https://pompyportraits.com/boudoir-poses-tips-for-photographers/) · 教程/文章 · 许可标注:未标注
 
-### 6.3 躺卧与睡姿(8)
+### 6.3 躺卧与睡姿(9)
 
 - **#291 躺姿与跪姿配方：sitting on heels 防膝盖错位** — [AI Image Generator NSFW Pose Prompts 2026](https://aiimagegeneratornsfw.com/nsfw-ai-pose-prompts-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.2
 - **#292 床上睡姿对照实测：大字/蜷缩/俯卧的“无防备感”** — [Kawaii Prompt Lab（寝姿ポーズ検証）](https://kawaiipromptlab.com/tips/sleeping-pose-test/) · 实测 · 许可标注:未标注
@@ -356,6 +359,7 @@
 - **#774 成人向“吊带裙侧卧曲线”私房：黄金时刻低角度窗光从侧面或侧后方打来、关掉室内灯；侧卧并用下方前臂撑起上身让肋骨离开床面，髋部上下叠齐、上方膝盖前移、下方腿伸长，留出腰与髋之间的凹线；空着的手放在腹部、腰线或头发上，拉长脖子** — [Boudoir Central / Boudoir Photography Club](https://boudoircentral.com/looks/cat-004) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1、6.7
 - **#829 成人向“地板躺姿”私房（没有床也能拍）：地上铺毯子或仿皮草地毯，把床上五个姿势（俯卧、手脚撑起拱背、侧卧、仰躺、换边侧卧）搬到地上，最大好处是能从正上方俯拍；靠四肢摆出“三角形”和留空制造曲线，头发在地毯上铺开，下巴转出下颌线，光源放在头顶一侧** — [Shutterbug（Yuliya Panchenko）/ Ed Verosky / McBoudoir](https://www.shutterbug.com/content/top-5-boudoir-photography-poses-floor) · 教程/文章 · 许可标注:未标注
 - **#1042 成人向私房十个基础姿势按“站→坐→跪→躺”排序：背身站、正面不对称站、斜坐椅边、反跪椅背、侧坐床、背坐回眸、俯卧抬小腿、四肢撑地、仰躺俯拍、侧卧收尾；每个姿势再换机位、裁切、视线、手和布料出多张** — [My Beautiful Boudoir Studio](https://www.mybeautifulboudoir.co.uk/boudoir-photography-workshop-leicester/boudoir-photography-posing-guide/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1
+- **#1615 成人向私房（boudoir）姿势的“拉长原则”：在身体各部位之间制造距离——躺姿一腿伸直一腿弯、坐姿颈部向上延伸不缩下巴、手臂与躯干留出一两英寸空隙、脚尖绷直延长腿线；手只用指尖轻触、给手一个“目的”** — [Lunarness（lunarness.com）](https://lunarness.com/blogs/guides/boudoir-photography-ideas-poses-lighting-and-creative-concepts) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1、6.2
 
 ### 6.5 手部与手势(3)
 
