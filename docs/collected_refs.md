@@ -2,13 +2,13 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 374 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 378 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
-## 1 场景主题(21 条)
+## 1 场景主题(22 条)
 
 
-### 1.1 室内与居所场景(13)
+### 1.1 室内与居所场景(14)
 
 - **#33 卧室肖像模板（非露骨基础款）** — [LustFind](https://lustfind.com/how-to/novelai-nsfw-image-guide) · 教程/文章 · 许可标注:未标注
 - **#38 把卧室当片场设计** — [VideoAny Blog](https://videoany.io/blog/posts/nsfw-ai-bedroom-scene-generator) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5
@@ -23,6 +23,7 @@
 - **#1238 成人向卧室场景要“有人住过”：按床型定调（king-size 皱白床单、低矮日式床、四柱床帐幔、丝绒贵妃椅）、用暖色台灯或纱帘晨光、床头放半杯水/充电手机/扣着的书、椅背搭衣服；人物要写“压陷床垫”避免悬浮，机位略高 10–15 度** — [HackAIGC Blog（hackaigc.com）](https://www.hackaigc.com/blog/bedroom-scene-prompt-ai) · 实测 · 许可标注:未标注
 - **#1503 成人向私房不只在卧室拍：七类地点各有“质感关键词”——精品酒店套房（丝绒家具、落地窗、浴缸）、自家非常规角落（洒满阳光的厨房台面、阅读角、走廊楼梯、带戏剧阴影的白墙）、有个性的影棚、工业风 loft（裸砖、水泥地、大窗与柔软内衣/飘逸布料的反差）、民宿木屋、华丽浴室（爪脚浴缸、雾面镜、蒸汽淋浴间）、包场咖啡馆/酒吧** — [Studio Phantasmagoria](https://phantasmagoria.ca/en/stunning-locations-for-boudoir-photoshoot-montreal/) · 教程/文章 · 许可标注:未标注
 - **#1607 成人向居家私房（boudoir）场景布置：通常以床为主场，也可用卧室角落或客厅一隅；先清掉床头柜上的水瓶、充电线等杂物让背景干净，选大窗或玻璃门附近，用白色纱帘柔化直射阳光，再加一两件家里现成的道具（复古镜子、一束花、毛绒盖毯）增加层次；手机人像模式虚化背景、高低机位都试** — [MC Boudoir（mcboudoir.com）](https://www.mcboudoir.com/post/diy-boudoir-photoshoot-tips-for-capturing-stunning-images-at-home) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5
+- **#1871 场景主题（成人私房场景选择：酒店/居家/影棚/浴缸/沙发各自的构图与布光限制——布局比装修重要，镜面会反出灯具，杂物多就收成近景，影棚缺床只能硬凑构图）** — [Skai Chan Photography（skaichanphotography.com）](https://skaichanphotography.com/articles/boudoir-photoshoot-locations-singapore) · 教程/文章 · 许可标注:未标注
 
 ### 1.2 户外城市与自然场景(1)
 
@@ -337,7 +338,7 @@
 - **#1431 成人向淋浴私房的“湿”要服务于暗示而不是暴露：肩头接水流、手贴瓷砖、隔着蒸汽的侧脸、背部曲线、湿布料贴身；造型决定基调——湿白棉衬衫偏古典浪漫、水下黑色内衣更大胆编辑感、薄纱睡袍有层次，裸身则靠线条、阴影和剪影；光比水更重要** — [TNM Creative](https://tnmcreative.ca/2026/06/27/shower-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 - **#1551 成人向艺术人体的“质感对比”：皮肤的柔与布料（丝绸雪纺顺曲线、亚麻粗纱半遮半露、白衬衫给结构）或粗糙表面（粗石、旧木、风化金属）的硬形成对话；硬光放大质感与瑕疵、软光把皮肤布料与表面融成一体，窗光掠过皮肤显出毛孔** — [Guy Carnegie（guycarnegie.com）](https://www.guycarnegie.com/exploring-texture-in-nude-photography-a-study-in-contrasts/) · 实测 · 许可标注:未标注 · 次要子分类:1.3、5.1
 
-## 6 姿势动作(50 条)
+## 6 姿势动作(51 条)
 
 
 ### 6.1 站立与全身姿态(22)
@@ -373,7 +374,7 @@
 - **#758 成人向“晨光、他的衬衫”私房跪姿：阴天侧窗光、关掉其余灯；跪在床上先直立再往脚跟坐回两厘米，躯干转向光约四分之三、近镜头一侧的胯微前送、腰轻拱、肩后沉；一手抬过腰（拢发、拉衬衫领口），一手落在大腿上，脸转开或被头发遮住** — [Boudoir Central](https://boudoircentral.com/looks/tpl-0001) · 教程/文章 · 许可标注:未标注
 - **#810 成人向“只用床单”私房（sheets only）：床单先遮后放——开场用跪坐、床单搭过胸前并用手托在胸下、低头看肩、拱背微抬下巴的“害羞”式，熟了再仰躺拱背、一手在发间一手抱身、床单穿过腿间、眼神对镜的“俏皮”式；坐床角膝盖分开、踮脚、床单从腿间拉到胸前做 implied nude，机位斜 45°；白床单反光柔、红色丝缎床单更戏剧** — [Angelica Pompy / Andreea B Ballen / LeeAnn Fulton Boudoir](https://pompyportraits.com/boudoir-poses-tips-for-photographers/) · 教程/文章 · 许可标注:未标注
 
-### 6.3 躺卧与睡姿(9)
+### 6.3 躺卧与睡姿(10)
 
 - **#291 躺姿与跪姿配方：sitting on heels 防膝盖错位** — [AI Image Generator NSFW Pose Prompts 2026](https://aiimagegeneratornsfw.com/nsfw-ai-pose-prompts-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.2
 - **#292 床上睡姿对照实测：大字/蜷缩/俯卧的“无防备感”** — [Kawaii Prompt Lab（寝姿ポーズ検証）](https://kawaiipromptlab.com/tips/sleeping-pose-test/) · 实测 · 许可标注:未标注
@@ -384,6 +385,7 @@
 - **#829 成人向“地板躺姿”私房（没有床也能拍）：地上铺毯子或仿皮草地毯，把床上五个姿势（俯卧、手脚撑起拱背、侧卧、仰躺、换边侧卧）搬到地上，最大好处是能从正上方俯拍；靠四肢摆出“三角形”和留空制造曲线，头发在地毯上铺开，下巴转出下颌线，光源放在头顶一侧** — [Shutterbug（Yuliya Panchenko）/ Ed Verosky / McBoudoir](https://www.shutterbug.com/content/top-5-boudoir-photography-poses-floor) · 教程/文章 · 许可标注:未标注
 - **#1042 成人向私房十个基础姿势按“站→坐→跪→躺”排序：背身站、正面不对称站、斜坐椅边、反跪椅背、侧坐床、背坐回眸、俯卧抬小腿、四肢撑地、仰躺俯拍、侧卧收尾；每个姿势再换机位、裁切、视线、手和布料出多张** — [My Beautiful Boudoir Studio](https://www.mybeautifulboudoir.co.uk/boudoir-photography-workshop-leicester/boudoir-photography-posing-guide/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1
 - **#1615 成人向私房（boudoir）姿势的“拉长原则”：在身体各部位之间制造距离——躺姿一腿伸直一腿弯、坐姿颈部向上延伸不缩下巴、手臂与躯干留出一两英寸空隙、脚尖绷直延长腿线；手只用指尖轻触、给手一个“目的”** — [Lunarness（lunarness.com）](https://lunarness.com/blogs/guides/boudoir-photography-ideas-poses-lighting-and-creative-concepts) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1、6.2
+- **#1887 成人向姿势动作（私房“侧卧扭身”地面姿势：成年模特侧躺朝镜头、上身慢慢扭离镜头、双臂放头顶，臀部成为钝角三角形顶点；贴地低机位拍，远侧手要露出一点）** — [Lounge Boudoir](https://loungeboudoir.com/boudoir-pose-breakdown-reclined-floor-pose-with-a-twist/) · 教程/文章 · 许可标注:未标注
 
 ### 6.5 手部与手势(3)
 
@@ -411,14 +413,15 @@
 - **#267 姿势锚点：先固定手脚，再倾斜上身** — [Kawaii Prompt Lab（Breast-Emphasizing Composition and Poses Guide）（Emphasizing with Pose）](https://kawaiipromptlab.com/en/tips/breast-emphasis-composition-guide/) · 实测 · 许可标注:未标注
 - **#290 成人向姿势三规则：先基础姿态，再朝向，最后≤2 个肢体细节** — [AI Image Generator NSFW Pose Prompts 2026](https://aiimagegeneratornsfw.com/nsfw-ai-pose-prompts-2026/) · 教程/文章 · 许可标注:未标注
 
-## 7 表情眼神(20 条)
+## 7 表情眼神(21 条)
 
 
-### 7.1 基础情绪表情(3)
+### 7.1 基础情绪表情(4)
 
 - **#946 成人向原创角色设定表三块 + 令牌清单：turnaround（character sheet, multiple views, front view, side view, back view, reference sheet, white background + OpenPose）/ 表情组（same face, neutral, happy smile, blush, angry, expression sheet）/ 服装细节标注（full outfit reference, detail closeups, color palette, accessories, labeled callouts）/ 可粘贴的发型、眼睛、体型、服装描述文字；之后当 IPAdapter 参考与 LoRA 数据集种子** — [AI Image Generator NSFW (aiimagegeneratornsfw.com)](https://aiimagegeneratornsfw.com/nsfw-ai-character-reference-sheet-2026/) · 实测 · 许可标注:未标注
 - **#1195 成人向角色表情：不写“sexy look”，拆成眼/嘴/眉三部分各一个词，再给一个“理由”而不是情绪标签；表情要中近景才看得见，换光比改脸更先改变情绪** — [Fellowi Blog（fellowi.com）](https://fellowi.com/blog/nsfw-ai-facial-expressions) · 教程/文章 · 许可标注:未标注
 - **#1567 成人向私房（boudoir）人像的眼神与下颌：同一姿势只换视线就换情绪——直视镜头（坦然自持）、看镜头旁某一点（更柔和）、垂眼看肩或手（安静私密，露出睫毛和脸颊线条）、闭眼低下巴呼气（平静）；下巴永远“额头前送、下巴微收”，尤其低机位近距离时** — [Annie Watson Photography](https://anniewatson.com/guides/how-to-pose-for-boudoir-sessions/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、7.3
+- **#1863 成人向表情眼神（私房 boudoir 的“柔视线 vs 强视线”两档：柔＝半垂眼睑、放松嘴部、出神的远望；强＝直视镜头、眉略压低或微挑；用“情绪提示”替代“摆眼神”）** — [SAM Studio（samstudio.ae）](https://samstudio.ae/mastering-the-gaze-how-to-capture-confidence-in-boudoir-photography/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.3、7.3
 
 ### 7.2 笑容与害羞红晕(1)
 
@@ -492,10 +495,10 @@
 
 - **#144 成人向场景道具：三件而非三十件** — [Fellowi Blog（NSFW 场景布置・道具）](https://fellowi.com/blog/nsfw-ai-scenes-and-settings) · 教程/文章 · 许可标注:未标注
 
-## 15 提示词结构与技巧(19 条)
+## 15 提示词结构与技巧(20 条)
 
 
-### 15.1 整体结构与顺序(10)
+### 15.1 整体结构与顺序(11)
 
 - **#173 成人向提示词六层结构与“一机位一主光一动作”** — [Chat18GPT Blog（NSFW AI Image Prompts）](https://www.chat18gpt.com/blog/nsfw-ai-image-prompt-guide) · 教程/文章 · 许可标注:未标注
 - **#230 标签引擎的八段顺序（成人向平台指南）** — [Xotic AI Image Prompting Guide](https://www.xotic.ai/docs/image-generation/prompting-guide) · 教程/文章 · 许可标注:未标注
@@ -507,6 +510,7 @@
 - **#1098 成人向 Pony 系提示九段顺序：人数配置 → 角色外观 → 构图景别 → 姿势动作 → 场景 → 风格 → 光与情绪 → LoRA 与触发词 → 质量词；人数要显式组合写（2girls, 1boy），单人加 solo 防多余人物；权重用 (tag:1.2) 显式写法，超过 1.4 或低于 0.5 易出伪影** — [Terenzium](https://terenzium.com/guides/prompt-engineering-for-nsfw-image-generation-structure-and-modifiers) · 实测 · 许可标注:未标注 · 次要子分类:15.2
 - **#1182 成人向（boudoir）提示词七段结构：主体+服装+姿势+场景+光线+机身镜头+风格；用 boudoir / glamour / editorial 等摄影措辞比直白俚语更容易通过输入审核** — [SoImages（soimages.com）](https://soimages.com/resources/how-to-write-nsfw-ai-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.3
 - **#1783 提示词结构与技巧（成人向）：八个槽位按“模型读的顺序”排——质量/风格锚→主体与人数→外观→服装或未着装→姿势与取景→动作/互动→场景→光与氛围；姿势与取景才是真正决定画面的位置，长提示词靠后部分几乎没有控制力** — [NSFW AI Writer（nsfwaiwriter.com）](https://www.nsfwaiwriter.com/blog/nsfw-ai-art) · 实测 · 许可标注:未标注 · 次要子分类:18.1
+- **#1879 成人向提示词结构（六栏顺序：成年主体→服装→姿势→场景→镜头与光→成片质感；姿势写成身体力学、每只手一个动作；按失败类型逐项定向修改）** — [AI Photo 博客（aiphoto.ai）](https://aiphoto.ai/blog/how-to-write-better-nsfw-ai-image-prompts) · 教程/文章 · 许可标注:未标注
 
 ### 15.2 权重与括号语法(4)
 
