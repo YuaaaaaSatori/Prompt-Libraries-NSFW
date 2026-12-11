@@ -2,7 +2,7 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 386 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 391 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(23 条)
@@ -46,7 +46,7 @@
 
 - **#857 成人向概念私房 conceptual boudoir：整组照片围绕一个你选的想法/故事，服装、道具、场景、光、后期都为它服务；和经典私房（以舒适与讨好光为中心）、美妆摄影（脸与妆）区分；主题可从一个多年的梦、新篇章、里程碑或某个年代/地点出发** — [Boudoir Guru](https://boudoir.guru/what-is-conceptual-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 
-## 2 景别构图(80 条)
+## 2 景别构图(81 条)
 
 
 ### 2.1 景别与取景(11)
@@ -102,7 +102,7 @@
 - **#1815 成人向景别构图（机位标签“主词＋协同词＋反向负面词”三件套）：每个机位主词配 2–3 个同向协同标签，再把相反机位放进负面——俯拍主词配 from above, looking down，负面放 upshot、eye level；仰拍配 from below, low angle, looking up，负面放 downshot、top-down view；侧拍配 profile，负面放 front view、back view** — [METACAMP：ABYSS（meta-camp.net）](https://meta-camp.net/camera-angle-prompt/) · 教程/文章 · 许可标注:未标注
 - **#1831 成人向景别构图（私房“回眸过肩＋镜子”机位：相机高度对准身体中段、保持水平不俯拍，全身站远 2–3 米、竖幅 4:5 并在头顶脚下留余量）：先让身体背对镜头摆好重心一侧胯、轻微腰弧，再只转头不转肩从近侧肩膀回看；转多少决定画面——四分之一只露颧骨，转满即直视镜头；镜中有灯时把正面柔光偏开几度防反光，关掉顶灯避免双重阴影** — [Boudoir Central（Look Library）](https://boudoircentral.com/looks/tpl-0006) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.1、2.5
 
-### 2.3 镜头焦段与景深(16)
+### 2.3 镜头焦段与景深(17)
 
 - **#172 成人向照片感：光源、镜头距离、角度、焦点四件事** — [Nureta Developer Guides（Lighting, Camera, and Composition）](https://developer.nureta.ai/blog/nsfw-image-lighting-composition-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1
 - **#418 成人向角色图的景深：说清哪个部位清晰、主体先写、用光而不只用虚化做分离** — [Fellowi Blog Focus and Backgrounds in Adult AI Character Art](https://fellowi.com/blog/nsfw-ai-depth-of-field-and-backgrounds) · 实测 · 许可标注:未标注
@@ -120,6 +120,7 @@
 - **#1743 成人向私房（boudoir）机位与镜头：略高机位俯拍拉长身形、让被摄者更放松；镜子在一张图里同时给出两个角度；50mm f/1.8 或 85mm f/1.4 大光圈定焦做浅景深，影子用来塑形** — [Aesthetics of Photography（aestheticsofphotography.com）](https://aestheticsofphotography.com/boudoir-photography-for-photographers-getting-started/) · 教程/文章 · 许可标注:未标注
 - **#1903 成人向景别构图（私房摄影的机位与布景：主题房间当片场、清掉杂物；窗光在背后当轮廓光时用前方补光把亮度配平；广角时人物放画面中央防变形；全身从低机位拍拉长腿，站姿近镜头一侧膝盖弯并转离镜头）** — [Amateur Photographer（Boudoir photography – the complete guide）](https://amateurphotographer.com/technique/expert_advice/successful-boudoir-photography-complete-guide/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
 - **#1954 成人向：景别+机位+镜头+景深四层叠加** — [aiimagegeneratornsfw.com（NSFW 镜头角度提示词）](https://aiimagegeneratornsfw.com/nsfw-ai-camera-angle-prompts-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
+- **#1961 成人向镜头词典：力量/亲密/展示/动感四类目标选镜头** — [HackAIGC](https://www.hackaigc.com/blog/nsfw-camera-angle-prompts-2026) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
 
 ### 2.4 构图法则与画幅(12)
 
@@ -251,10 +252,10 @@
 - **#97 bare back / backless outfit 背部露出** — [Danbooru Wiki (社区维基，无明确开源许可，仅摘要+短标签)](https://danbooru.donmai.us/wiki_pages/bare_back) · 社区维基 · 许可标注:无明确许可(仅摘要/链接)
 - **#268 横乳/下乳/侧谷间对照：露出程度与服装副作用** — [Kawaii Prompt Lab（Sideboob & Underboob Prompt Test）](https://kawaiipromptlab.com/en/tips/sideboob-underboob-test/) · 实测 · 许可标注:未标注
 
-## 5 光影氛围(71 条)
+## 5 光影氛围(73 条)
 
 
-### 5.1 光源与方向(35)
+### 5.1 光源与方向(36)
 
 - **#40 丝绸闺房窗光（CarePhoto 提示词）** — [CarePhoto AI](https://www.carephoto.art/prompt-bank/boudoir-silk-window-light) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.1
 - **#202 光线方向短语与四种胶片调色** — [PicassoIA Blog（5 Camera Angle Prompts for Adult AI Photos）（Lighting Direction & Film Stock）](https://blog.picassoia.com/5-camera-angle-prompts-for-adult-ai-photos) · 教程/文章 · 许可标注:未标注 · 次要子分类:8.3
@@ -291,10 +292,12 @@
 - **#1799 光影氛围（成人向）：成人向画面“六层”提示中光是最大杠杆——每次都写光源方向（从左/从上/从后）加质感（柔/硬/漫射/方向性）两个词；golden hour、Rembrandt、backlit rim、candlelight、晨窗光、chiaroscuro 各自对应不同情绪；服装和人物也用具体名词代替 beautiful/lingerie** — [PicassoIA 博客（blog.picassoia.com）](https://blog.picassoia.com/how-to-prompt-ai-art-for-better-adult-scenes) · 教程/文章 · 许可标注:未标注
 - **#1839 成人向光影氛围（私房“逆光窗光”：唯一光源是太阳，放在成年模特身后或侧面而不是正面）：窗上挂薄纱窗帘把阳光变成大面柔光、同时当作白背景；用反光板从正面补回阴影；按脸测光再加亮约两档，让纱帘过曝成白色、皮肤柔亮；去掉反光板并按窗户曝光则变成带亮边的剪影** — [Las Vegas Glamour Boudoir（lasvegasglamourboudoir.com）](https://www.lasvegasglamourboudoir.com/blog/soft-and-sexy-backlit-window-light-boudoir-photography) · 教程/文章 · 许可标注:未标注
 - **#1919 成人向光影氛围（成年角色肖像的“光源句”写法：先写光源在角色的哪一侧，再写阴影软硬；身份设定图用中性光）** — [Lewdora（动漫光线提示指南）](https://www.lewdora.com/guides/anime-ai-lighting-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.7
+- **#1978 成人向：光照×质感组合（えっち寄り质感/夜景湿润肤质）（成人向）** — [としあきdiffusion Wiki「みんなの呪文広場」](https://wikiwiki.jp/sd_toshiaki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%91%AA%E6%96%87%E5%BA%83%E5%A0%B4) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.2
 
-### 5.2 时段与天空光(1)
+### 5.2 时段与天空光(2)
 
 - **#1575 成人向外景私房按“时段选光”：黄金时刻柔暖适合浪漫空灵、蓝调时刻冷而有情绪、正午硬光要躲进阴影或加柔光布、阴天天然柔光无硬影、夜间用人工光加长曝光做戏剧感；再按地形配氛围（山景显力量、湖边加水的流动感、林间斑驳光、沙漠暖色、老镇做旧质感、瀑布给竖构图）** — [Sabrina Harrison Photography](https://www.sabrinaharrisonphotography.com/beyond-the-studio) · 教程/文章 · 许可标注:未标注
+- **#1986 成人向：色调分级与焦点构图——暖金/冷蓝夜/高反差黑色电影** — [Nureta Developer](https://developer.nureta.ai/blog/nsfw-image-lighting-composition-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4、8.3
 
 ### 5.3 室内光源与色温(7)
 
@@ -343,10 +346,10 @@
 - **#1431 成人向淋浴私房的“湿”要服务于暗示而不是暴露：肩头接水流、手贴瓷砖、隔着蒸汽的侧脸、背部曲线、湿布料贴身；造型决定基调——湿白棉衬衫偏古典浪漫、水下黑色内衣更大胆编辑感、薄纱睡袍有层次，裸身则靠线条、阴影和剪影；光比水更重要** — [TNM Creative](https://tnmcreative.ca/2026/06/27/shower-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 - **#1551 成人向艺术人体的“质感对比”：皮肤的柔与布料（丝绸雪纺顺曲线、亚麻粗纱半遮半露、白衬衫给结构）或粗糙表面（粗石、旧木、风化金属）的硬形成对话；硬光放大质感与瑕疵、软光把皮肤布料与表面融成一体，窗光掠过皮肤显出毛孔** — [Guy Carnegie（guycarnegie.com）](https://www.guycarnegie.com/exploring-texture-in-nude-photography-a-study-in-contrasts/) · 实测 · 许可标注:未标注 · 次要子分类:1.3、5.1
 
-## 6 姿势动作(52 条)
+## 6 姿势动作(53 条)
 
 
-### 6.1 站立与全身姿态(23)
+### 6.1 站立与全身姿态(24)
 
 - **#203 成人向复古 Pinup：魅力光 + 俏皮姿势 + 年代造型** — [AI Image Generator NSFW（How to Make Pinup NSFW AI Art 2026）](https://aiimagegeneratornsfw.com/how-to-make-pinup-nsfw-ai-art-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.6、8.3
 - **#339 闺房姿势五原则与五个经典姿势** — [Believe in Boudoir The Art of Posing in Sensual Boudoir](https://blog.believeinboudoir.com/intro-to-posing-for-boudoir/) · 教程/文章 · 许可标注:未标注
@@ -371,6 +374,7 @@
 - **#1751 成人向私房（boudoir）姿势与机位：姿势成立靠“留出空隙、有一条长线、视线有去处”三件事；同一个姿势换体型时改的是机位高度、转身幅度与四肢伸展距离，而不是换姿势；手要有事做（摸头发、袍子下摆、床沿、锁骨）** — [Inna Portraits（innaportraits.com）](https://innaportraits.com/top-boudoir-poses-every-body-type/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5
 - **#1775 成人向姿势动作（私房照提示词五要素：成年身份、姿势与机位、服装与遮挡度、场景与光、质量边界）：站姿重心一腿＋侧窗光、床沿坐姿一膝斜放＋晨光、正上方俯拍躺姿用床单做画框、三分之四肩角一手轻托脸＋戏剧侧光；遮挡程度要明说，不要交给 sexy 这类笼统风格词** — [BOUDOIR ME（boudoirme.com）](https://boudoirme.com/ai-boudoir-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、5.1
 - **#1911 成人向年龄与体型锚点（丰腴成年女性私房姿势：侧卧叠腿、坐姿前倾、过肩回眸、屈膝半躺、单胯承重站、拉衣角、靠墙）** — [Wild Queen Creative（Top 10 Boudoir Poses for Curvy Women）](https://www.wildqueencreative.com/post/top-10-boudoir-poses-curvy-women) · 教程/文章 · 许可标注:未标注 · 次要子分类:19.1
+- **#1970 成人向姿势→情绪映射：机位/姿势词自带强弱关系（成人向）** — [HackAIGC](https://www.hackaigc.com/blog/anime-girl-nsfw-prompt-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、7.1
 
 ### 6.2 坐姿(5)
 
@@ -593,10 +597,10 @@
 
 - **#175 分级标签 general / sensitive / nsfw / explicit 的控制** — [スタジオ真榊 画像生成プロンプト大辞典（illustrious向け）（レーティング）](https://studiomasakaki.com/articles/10051055/) · 教程/文章 · 许可标注:未标注
 
-## 19 年龄与体型锚点(14 条)
+## 19 年龄与体型锚点(15 条)
 
 
-### 19.1 成年角色锚点(6)
+### 19.1 成年角色锚点(7)
 
 - **#229 体型提示的“成年地板”：mature female 必写＋负面成人块** — [PROMPT ABYSS Body Physique Prompt Master Guide](https://promptabyss.com/body-physique-prompt-master-guide/) · 教程/文章 · 许可标注:未标注 · 次要子分类:18.2
 - **#1084 丰满成年女性私房姿势的三个共同点：拉长躯干、做出腰臀 S 曲线、四肢斜放不压平；梨形身材引导视线向上并扭腰，苹果形身材用侧角度以腿和肩领先** — [Bri Valiente Boudoir](https://brivaliente.com/2026/09/15/plus-size-boudoir-poses/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、19.2
@@ -604,6 +608,7 @@
 - **#1175 无审查动漫模型的成年锚点与标签顺序：1girl 只是人数不是年龄，必须加 mature female/adult woman/具体 30+ 岁/mature face；脸显小就补年龄数字与 smile lines、删校园词** — [SpicyAPI Blog（spicyapi.ai）](https://spicyapi.ai/blog/danbooru-tags-nsfw-anime-guide) · 实测 · 许可标注:未标注
 - **#1271 成人向动漫模型（Anima Turbo）的标签顺序与分级标签：质量词→分级标签（safe / sensitive / nsfw…）→人数→成年声明（adult woman, mature female）→角色块（发型、瞳色、一个标志性痣）→服装/地点/姿势/光；角色块整段复用＋锁种子，一次只改一个子句** — [SpicyAPI Blog（spicyapi.ai）](https://spicyapi.ai/blog/how-to-make-nsfw-anime-art-with-ai) · 实测 · 许可标注:未标注 · 次要子分类:15.1
 - **#1287 成人向非露骨肖像的八格概念表：成年角色与外貌、服装与造型、地点、光线、机位、表情、画风、画幅方向，先出基础版再逐项小改，发布前按“年龄外观、脸、手与比例、服装一致、背景、文字、是否像真人、平台规则”核对** — [artdaily（artdaily.com）](https://artdaily.com/news/199547/How-To-Make-NSFW-Images-with-AI) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4、5.1
+- **#1962 成人向提示词五块结构：把成年年龄写进身份块并全程锁定** — [Lewdora](https://www.lewdora.com/guides/nsfw-anime-ai-prompts) · 教程/文章 · 许可标注:未标注
 
 ### 19.2 体型词汇(7)
 
