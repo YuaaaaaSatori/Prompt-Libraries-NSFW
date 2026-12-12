@@ -2,7 +2,7 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 391 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 393 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(23 条)
@@ -252,10 +252,10 @@
 - **#97 bare back / backless outfit 背部露出** — [Danbooru Wiki (社区维基，无明确开源许可，仅摘要+短标签)](https://danbooru.donmai.us/wiki_pages/bare_back) · 社区维基 · 许可标注:无明确许可(仅摘要/链接)
 - **#268 横乳/下乳/侧谷间对照：露出程度与服装副作用** — [Kawaii Prompt Lab（Sideboob & Underboob Prompt Test）](https://kawaiipromptlab.com/en/tips/sideboob-underboob-test/) · 实测 · 许可标注:未标注
 
-## 5 光影氛围(73 条)
+## 5 光影氛围(74 条)
 
 
-### 5.1 光源与方向(36)
+### 5.1 光源与方向(37)
 
 - **#40 丝绸闺房窗光（CarePhoto 提示词）** — [CarePhoto AI](https://www.carephoto.art/prompt-bank/boudoir-silk-window-light) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.1
 - **#202 光线方向短语与四种胶片调色** — [PicassoIA Blog（5 Camera Angle Prompts for Adult AI Photos）（Lighting Direction & Film Stock）](https://blog.picassoia.com/5-camera-angle-prompts-for-adult-ai-photos) · 教程/文章 · 许可标注:未标注 · 次要子分类:8.3
@@ -293,6 +293,7 @@
 - **#1839 成人向光影氛围（私房“逆光窗光”：唯一光源是太阳，放在成年模特身后或侧面而不是正面）：窗上挂薄纱窗帘把阳光变成大面柔光、同时当作白背景；用反光板从正面补回阴影；按脸测光再加亮约两档，让纱帘过曝成白色、皮肤柔亮；去掉反光板并按窗户曝光则变成带亮边的剪影** — [Las Vegas Glamour Boudoir（lasvegasglamourboudoir.com）](https://www.lasvegasglamourboudoir.com/blog/soft-and-sexy-backlit-window-light-boudoir-photography) · 教程/文章 · 许可标注:未标注
 - **#1919 成人向光影氛围（成年角色肖像的“光源句”写法：先写光源在角色的哪一侧，再写阴影软硬；身份设定图用中性光）** — [Lewdora（动漫光线提示指南）](https://www.lewdora.com/guides/anime-ai-lighting-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.7
 - **#1978 成人向：光照×质感组合（えっち寄り质感/夜景湿润肤质）（成人向）** — [としあきdiffusion Wiki「みんなの呪文広場」](https://wikiwiki.jp/sd_toshiaki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%91%AA%E6%96%87%E5%BA%83%E5%A0%B4) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.2
+- **#2014 成人向场景光源实用表：烛光/霓虹/电视光/月光/壁炉 + 三点布光 + 调色** — [HackAIGC（成人向）](https://www.hackaigc.com/blog/cinematic-lighting-prompt-nsfw) · 实测 · 许可标注:未标注
 
 ### 5.2 时段与天空光(2)
 
@@ -423,7 +424,7 @@
 - **#267 姿势锚点：先固定手脚，再倾斜上身** — [Kawaii Prompt Lab（Breast-Emphasizing Composition and Poses Guide）（Emphasizing with Pose）](https://kawaiipromptlab.com/en/tips/breast-emphasis-composition-guide/) · 实测 · 许可标注:未标注
 - **#290 成人向姿势三规则：先基础姿态，再朝向，最后≤2 个肢体细节** — [AI Image Generator NSFW Pose Prompts 2026](https://aiimagegeneratornsfw.com/nsfw-ai-pose-prompts-2026/) · 教程/文章 · 许可标注:未标注
 
-## 7 表情眼神(22 条)
+## 7 表情眼神(23 条)
 
 
 ### 7.1 基础情绪表情(5)
@@ -446,7 +447,7 @@
 
 - **#1223 成人向快感表情分级写法（PixAI Tsubaki.2 自然语言）：先定强度再加部件——轻度“目を潤ませ蕩けた表情”→中度“焦点の合わない目、舌を出す”→重度“白目・涎”；白目/心形瞳/涎量自然语言不稳时补 rolling eyes、heart-shaped pupils、drooling** — [エロいAI屋さんの研究所（tech.eroiai.com）](https://tech.eroiai.com/ahegao-prompt/) · 教程/文章 · 许可标注:未标注
 
-### 7.5 暧昧与挑逗表情(14)
+### 7.5 暧昧与挑逗表情(15)
 
 - **#35 诱惑表情：seductive smile / sensual expression** — [で、AIはなんて？](https://ai-nante.com/seductive-expression-prompts/) · 教程/文章 · 许可标注:未标注
 - **#36 唇部与细节标签（配 seductive smile）** — [で、AIはなんて？](https://ai-nante.com/seductive-expression-prompts/) · 教程/文章 · 许可标注:未标注
@@ -462,6 +463,7 @@
 - **#1479 成人向私房的表情别写“性感”二字，拆成摄影师现场口令：鼻吸口呼、双唇微分（不嘟嘴）；低头前伸下巴；“柔和的眼睛”＝眼部放松、不盯一点；smize（先大笑再只放松嘴、眼里留笑意）；慢慢闭眼再睁开“看穿镜头”；放松额头和下颌、舌抵上颚；可选凶一点的挑衅眼神** — [SBB Studios（sbbstudios.com）](https://www.sbbstudios.com/expression-guide/) · 实测 · 许可标注:未标注 · 次要子分类:7.1、7.4
 - **#1639 成人向私房（boudoir）人像的“魅惑表情”：视线柔和地略偏离镜头避免“车灯前的小鹿”式瞪眼（笑眼 sm-eyes：下眼睑微收、眼神放松），嘴部用深吸气后从唇间慢慢呼气得到自然微张或轻嘟，表情来自放松而非摆出来；柔和散射光配合** — [Bohemian Nights Photography Blog（bohemiannightsphotography.com）](https://bohemiannightsphotography.com/blog/tips-for-capturing-natural-sultry-expressions-in-your-boudoir-photos/) · 教程/文章 · 许可标注:未标注 · 次要子分类:7.1、7.4
 - **#1727 成人向私房（boudoir）表情眼神：四种眼神——望向光源（像在远处等待爱人）、视线垂向自己肩膀（神秘、挑逗）、直视镜头并微眯眼（强烈而刻意的连接）、完全闭眼（像在梦里）；嘴部放松下颌、用嘴缓慢呼气后保持双唇微开；大笑少用，多用“用眼睛笑”的狡黠浅笑，表情不真诚会毁掉照片** — [Dream In Blue Photography（dreaminbluephotos.com）](https://dreaminbluephotos.com/pro-posing-tips-part-2/) · 教程/文章 · 许可标注:未标注
+- **#2000 成人向表情标签：torogao/ahegao/aroused/naughty face 等强度分级** — [Cosbooru Wiki（成人向分组）](https://cos.booru.nl/wiki_pages/tag_group:face_tags) · 教程/文章 · 许可标注:未标注
 
 ## 8 风格胶片(4 条)
 
