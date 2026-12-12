@@ -2,7 +2,7 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 393 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 394 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(23 条)
@@ -347,10 +347,10 @@
 - **#1431 成人向淋浴私房的“湿”要服务于暗示而不是暴露：肩头接水流、手贴瓷砖、隔着蒸汽的侧脸、背部曲线、湿布料贴身；造型决定基调——湿白棉衬衫偏古典浪漫、水下黑色内衣更大胆编辑感、薄纱睡袍有层次，裸身则靠线条、阴影和剪影；光比水更重要** — [TNM Creative](https://tnmcreative.ca/2026/06/27/shower-boudoir-photography/) · 实测 · 许可标注:未标注 · 次要子分类:4.4
 - **#1551 成人向艺术人体的“质感对比”：皮肤的柔与布料（丝绸雪纺顺曲线、亚麻粗纱半遮半露、白衬衫给结构）或粗糙表面（粗石、旧木、风化金属）的硬形成对话；硬光放大质感与瑕疵、软光把皮肤布料与表面融成一体，窗光掠过皮肤显出毛孔** — [Guy Carnegie（guycarnegie.com）](https://www.guycarnegie.com/exploring-texture-in-nude-photography-a-study-in-contrasts/) · 实测 · 许可标注:未标注 · 次要子分类:1.3、5.1
 
-## 6 姿势动作(53 条)
+## 6 姿势动作(54 条)
 
 
-### 6.1 站立与全身姿态(24)
+### 6.1 站立与全身姿态(25)
 
 - **#203 成人向复古 Pinup：魅力光 + 俏皮姿势 + 年代造型** — [AI Image Generator NSFW（How to Make Pinup NSFW AI Art 2026）](https://aiimagegeneratornsfw.com/how-to-make-pinup-nsfw-ai-art-2026/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.6、8.3
 - **#339 闺房姿势五原则与五个经典姿势** — [Believe in Boudoir The Art of Posing in Sensual Boudoir](https://blog.believeinboudoir.com/intro-to-posing-for-boudoir/) · 教程/文章 · 许可标注:未标注
@@ -376,6 +376,7 @@
 - **#1775 成人向姿势动作（私房照提示词五要素：成年身份、姿势与机位、服装与遮挡度、场景与光、质量边界）：站姿重心一腿＋侧窗光、床沿坐姿一膝斜放＋晨光、正上方俯拍躺姿用床单做画框、三分之四肩角一手轻托脸＋戏剧侧光；遮挡程度要明说，不要交给 sexy 这类笼统风格词** — [BOUDOIR ME（boudoirme.com）](https://boudoirme.com/ai-boudoir-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、5.1
 - **#1911 成人向年龄与体型锚点（丰腴成年女性私房姿势：侧卧叠腿、坐姿前倾、过肩回眸、屈膝半躺、单胯承重站、拉衣角、靠墙）** — [Wild Queen Creative（Top 10 Boudoir Poses for Curvy Women）](https://www.wildqueencreative.com/post/top-10-boudoir-poses-curvy-women) · 教程/文章 · 许可标注:未标注 · 次要子分类:19.1
 - **#1970 成人向姿势→情绪映射：机位/姿势词自带强弱关系（成人向）** — [HackAIGC](https://www.hackaigc.com/blog/anime-girl-nsfw-prompt-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、7.1
+- **#2007 成人向姿势标签组（img-booru）：单人/双人姿势分类与手部位置词** — [img-booru Wiki](https://vcl.yerf.org/tags/tag_group%3Apose/wiki) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.6
 
 ### 6.2 坐姿(5)
 
